@@ -221,6 +221,10 @@ It is used by `peppol-directory-searchclient` but can also be used stand alone -
 
 # News and noteworthy
 
+v1.0.3 - work in progress
+* Requires at least ph-commons 12.9.2
+* Added the new class `CPeppolDirectoryClientVersion` in `peppol-directory-client` with the constants `BUILD_VERSION` and `BUILD_TIMESTAMP`, read from the build-time generated `peppol-directory-client-version.properties`
+
 v1.0.2 - 2026-11-15
 * Added the new BOM artifact `com.helger.peppol.directory:peppol-directory-client-bom` that manages the versions of all artifacts of this project.
   Import it instead of `peppol-directory-client-parent-pom` to resolve the versions of the Directory client artifacts
